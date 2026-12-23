@@ -35,7 +35,7 @@ import { NavGroup } from '@/types';
  */
 export const navGroups: NavGroup[] = [
   {
-    label: 'Overview',
+    label: 'Farooq',
     items: [
       {
         title: 'Dashboard',
